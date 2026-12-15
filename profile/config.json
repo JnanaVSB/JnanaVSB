@@ -1,0 +1,72 @@
+{
+  "username": "JnanaVSB",
+  "header": {
+    "nameLines": ["JNANA", "BOYAPATI"],
+    "role": "Grad researcher building LLM-driven robot control",
+    "location": "Arizona State University, Arizona, USA",
+    "avatar": "avatar.jpg",
+    "avatarCrop": null
+  },
+  "about": [
+    { "message": "feat: LLM orchestrator agent that writes rewards, prompts and configs", "date": "today" },
+    { "message": "study: robotics fundamentals: dynamics, control, ROS 2, VLAs", "date": "this week" },
+    { "message": "ship: FORGE multi-robot support: Go2, Spot, H1 and 7 more legged robots", "date": "2026" },
+    { "message": "init: graduate research at ASU on robot learning", "date": "2023" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "MuJoCo", "icon": null },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "Matplotlib", "icon": null },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "LangGraph", "icon": "langgraph" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Ollama", "icon": "ollama" },
+    { "name": "Jinja", "icon": "jinja" },
+    { "name": "pytest", "icon": "pytest" },
+    { "name": "MATLAB", "icon": null },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "GO2_CRAWL",
+      "url": "https://github.com/JnanaVSB/GO2_CRAWL",
+      "description": "A crouched crawl for the Unitree Go2, from PCA and Dynamic Movement Primitives tuned by LLM controllers.",
+      "language": "Python",
+      "tags": ["quadruped", "DMP", "LLM"]
+    },
+    {
+      "name": "SIMBICON-Controller",
+      "url": "https://github.com/JnanaVSB/SIMBICON-Controller",
+      "description": "The SIMBICON balance controller rebuilt in MuJoCo, from a 2D walker to a stable 3D gait.",
+      "language": "Python",
+      "tags": ["biped", "MuJoCo", "control"]
+    },
+    {
+      "name": "LeapVO_Training_Script",
+      "url": "https://github.com/JnanaVSB/LeapVO_Training_Script",
+      "description": "A training script for visual odometry, based on the LEAP-VO paper.",
+      "language": "Python",
+      "tags": ["visual odometry", "PyTorch"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/JnanaVSB" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/jnanaboyapati/" },
+    { "label": "Email", "icon": "email", "url": "" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "sub": "#7A5E5A",
+      "shades": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "sub": "#A98F8B",
+      "shades": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
